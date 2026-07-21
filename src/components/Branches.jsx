@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, ExternalLink } from "lucide-react";
+import { MapPin, ExternalLink, MessageCircle } from "lucide-react";
 import { BRANCHES } from "../constants";
 
 export default function Branches() {
@@ -52,6 +52,17 @@ export default function Branches() {
               >
                 Cómo llegar
                 <ExternalLink className="h-4 w-4" />
+              </a>
+              <a
+                href={`https://wa.me/${branch.whatsapp}?text=${encodeURIComponent(
+                  `Hola, quiero información de Central de Carnes ${branch.name}.`
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-2 flex items-center gap-1.5 text-sm font-semibold text-marino/70 hover:text-rojo transition-colors cursor-pointer"
+              >
+                <MessageCircle className="h-4 w-4" />
+                {branch.whatsappDisplay}
               </a>
             </motion.div>
           ))}
