@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
 import { ArrowRight, MessageCircle, ShieldCheck, Truck, Tag } from "lucide-react";
-import BullLogo from "./BullLogo";
 import { ORDER_URL, WHATSAPP_URL } from "../constants";
 
 const fadeUp = {
@@ -18,9 +17,11 @@ export default function Hero() {
       id="inicio"
       className="relative overflow-hidden bg-marino pt-32 pb-24 sm:pt-40 sm:pb-32"
     >
-      <BullLogo
-        variant="white"
-        className="pointer-events-none absolute -right-24 -top-16 h-[26rem] w-[26rem] opacity-[0.06] sm:h-[34rem] sm:w-[34rem]"
+      <img
+        src="/logo-central-carnes.png"
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-24 -top-16 h-[26rem] w-[26rem] opacity-[0.08] grayscale brightness-0 invert sm:h-[34rem] sm:w-[34rem]"
       />
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(196,30,58,0.25),transparent_55%)]" />
 

@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, MessageCircle } from "lucide-react";
-import BullLogo from "./BullLogo";
 import { ORDER_URL, WHATSAPP_URL } from "../constants";
 
 const LINKS = [
@@ -31,7 +30,11 @@ export default function Navbar() {
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8">
         <a href="#inicio" className="flex items-center gap-2.5 shrink-0">
-          <BullLogo className="h-9 w-9 sm:h-11 sm:w-11" variant="white" />
+          <img
+            src="/logo-central-carnes.png"
+            alt="Central de Carnes"
+            className="h-9 w-9 sm:h-11 sm:w-11"
+          />
           <span className="font-display text-lg sm:text-xl font-semibold tracking-wide text-white">
             CENTRAL DE CARNES
           </span>

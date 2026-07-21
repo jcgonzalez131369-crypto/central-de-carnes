@@ -1,4 +1,3 @@
-import BullLogo from "./BullLogo";
 import { BRANCHES, WHATSAPP_URL, WHATSAPP_DISPLAY } from "../constants";
 
 export default function Footer() {
@@ -8,7 +7,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-3">
           <div>
             <div className="flex items-center gap-2.5">
-              <BullLogo className="h-10 w-10" variant="white" />
+              <img
+                src="/logo-central-carnes.png"
+                alt="Central de Carnes"
+                className="h-10 w-10"
+              />
               <span className="font-display text-lg font-semibold tracking-wide">
                 CENTRAL DE CARNES
               </span>

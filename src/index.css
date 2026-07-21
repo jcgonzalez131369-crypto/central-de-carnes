@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-rojo: #C41E3A;
-  --color-rojo-dark: #a1172f;
-  --color-marino: #1B2A5E;
-  --color-marino-dark: #131f47;
+  --color-rojo: #BA050A;
+  --color-rojo-dark: #8F0407;
+  --color-marino: #0E2270;
+  --color-marino-dark: #0A1955;
   --font-display: "Oswald", "Inter", sans-serif;
   --font-sans: "Inter", system-ui, sans-serif;
 }
